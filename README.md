@@ -2,4 +2,4 @@
 
 Una app para ayudar a encontrar mascotas perdidas.
 
-Web: pendiente de despliegue.
+Web: https://petfinde-react.vercel.app/
